@@ -16,7 +16,7 @@ public class SecurityConfig {
     @Bean
     SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
         http.authorizeHttpRequests(auth -> auth
-                .requestMatchers("/", "/css/**", "/js/**", "/login", "/register", "/shop", "/shop/**", "/error").permitAll()
+                .requestMatchers("/", "/css/**", "/js/**", "/images/**", "/login", "/register", "/shop", "/shop/**", "/error").permitAll()
                 .requestMatchers("/api/customer-chat", "/api/shop/**", "/api/orders/**", "/track/**", "/my-orders", "/account").hasRole("CUSTOMER")
                 .requestMatchers("/", "/products", "/products/**", "/sales", "/api/sales", "/customers", "/customers/**", "/suppliers", "/suppliers/**", "/expenses", "/reports", "/driver/**", "/api/delivery/**").hasRole("OWNER")
                 .anyRequest().authenticated())

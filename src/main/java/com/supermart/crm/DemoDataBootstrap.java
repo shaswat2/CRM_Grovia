@@ -17,7 +17,7 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.*;
 
-/** Seeds clearly fictional local demo records once, so the UI has useful data on first launch. */
+/** Seeds local demo business records and initializes the sourced retail product catalog. */
 @Component
 public class DemoDataBootstrap implements ApplicationRunner {
     private final JdbcTemplate db;
