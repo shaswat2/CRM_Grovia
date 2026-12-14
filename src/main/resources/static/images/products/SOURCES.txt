@@ -1,0 +1,5 @@
+Real product packaging photographs in this directory are from Open Food Facts contributors.
+Source records and image URLs are listed in ../../../product-catalog.tsv.
+Image license: Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0).
+Database source: Open Food Facts, https://world.openfoodfacts.org/ (accessed 2026-12-14).
+Please retain this attribution and the CC BY-SA notice when redistributing these images.

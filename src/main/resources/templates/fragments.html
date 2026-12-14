@@ -1,0 +1,18 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org"><body>
+<aside class="sidebar" th:fragment="sidebar(active)">
+  <a class="brand" href="/"><span class="brand-mark">G</span><span><b>Grovia</b><small>STORE OPERATIONS</small></span></a>
+  <div class="store-chip"><span class="store-icon">⌂</span><span><b>Grovia Market</b><small>Central store · Open</small></span><span class="live-dot"></span></div>
+  <div class="nav-label">WORKSPACE</div>
+  <nav>
+    <a href="/" th:classappend="${active == 'dashboard'} ? ' active'"><span>▦</span> Overview</a>
+    <a href="/sales" th:classappend="${active == 'sales'} ? ' active'"><span>▣</span> Sales & checkout</a>
+    <a href="/products" th:classappend="${active == 'products'} ? ' active'"><span>◈</span> Products & stock</a>
+    <a href="/customers" th:classappend="${active == 'customers'} ? ' active'"><span>♙</span> Customers</a>
+    <a href="/suppliers" th:classappend="${active == 'suppliers'} ? ' active'"><span>⌁</span> Suppliers</a>
+    <a href="/expenses" th:classappend="${active == 'expenses'} ? ' active'"><span>↗</span> Expenses</a>
+    <a href="/reports" th:classappend="${active == 'reports'} ? ' active'"><span>▤</span> Reports</a>
+  </nav>
+  <div class="sidebar-bottom"><div class="help-card"><span class="help-icon">✦</span><b>Need a hand?</b><small>Everything your store needs, in one place.</small><a href="/reports">Explore reports <span>→</span></a></div><a class="user-row user-link" href="/profile"><div class="avatar">G</div><span><b>Grovia account</b><small>Store manager profile</small></span><span class="dots">···</span></a></div>
+</aside>
+</body></html>
